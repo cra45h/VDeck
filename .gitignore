@@ -1,0 +1,26 @@
+# Qt build folders
+build/
+vdeck/build/
+**/build/
+debug/
+release/
+**/debug/
+**/release/
+
+# Qt user files
+*.user
+*.pro.user
+*.pro.user.*
+*.user.*
+
+# C++ build files
+*.o
+*.obj
+*.exe
+*.dll
+*.pdb
+*.ilk
+
+# IDE files
+.vscode/
+.vs/

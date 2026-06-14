@@ -1,0 +1,23 @@
+<RCC>
+    <qresource prefix="/">
+        <file>agents/breach.png</file>
+        <file>agents/kayo.png</file>
+        <file>agents/killjoy.png</file>
+        <file>agents/phoenix.png</file>
+        <file>agents/raze.png</file>
+        <file>agents/sage.png</file>
+        <file>agents/viper.png</file>
+        <file>agents/card.png</file>
+        <file>agents/button.png</file>
+        <file>agents/cursor.png</file>
+        <file>agents/mainmenu.png</file>
+        <file>agents/font.ttf</file>
+        <file>agents/background.png</file>
+        <file>agents/dialoguebox.png</file>
+        <file>agents/m1.mp3</file>
+        <file>agents/m2.mp3</file>
+        <file>agents/m3.mp3</file>
+        <file>agents/s1.mp3</file>
+        <file>agents/s2.mp3</file>
+    </qresource>
+</RCC>
